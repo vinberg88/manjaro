@@ -51,7 +51,7 @@ Time to test Mate deskop for MANJARO and WSL - 2026
 
 Setup MATE desktop for Manjaro via Github: https://github.com/vinberg88/manjaro/blob/main/Manjaro-Mate.txt
 
-Setup MATE for Manjaro via YouTube: Comming SONE..
+Setup MATE for Manjaro via YouTube: https://www.youtube.com/watch?v=JunEBGGzBJ4
 
 <p align="center">
     <a href="https://github.com/vinberg88/manjaro/blob/main/Manjaro-Mate.txt">
