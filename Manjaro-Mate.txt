@@ -6,9 +6,7 @@ How to install MATE desktop via Manjaro - WSL - TEXT via GITHUB.
 https://github.com/vinberg88/manjaro/blob/main/Manjaro-Mate.txt
 
 How to install MATE desktop via Manjaro - WSL - Movie via YOUTUBE
-Comming SONE..
-
-Download Manjaro here: https://github.com/vinberg88/manjaro
+https://www.youtube.com/watch?v=JunEBGGzBJ4
 
 TOOLS THAT I USE FOR WSL and WINDOWS 11 - 2026 - MANJARO AND MATE DESKTOP
 
@@ -22,28 +20,28 @@ WSL UI - This tool is free and works like Raft WSL
 https://apps.microsoft.com/detail/9p8548knj2m9?hl=sv-SE&gl=SE
 
 
-██████████████████  ████████   Watch videos via YouTUBE: https://www.youtube.com/@mattiasvinberg
+██████████████████  ████████    Enjoy Manjaro on WSL and Mate desktop.
 ██████████████████  ████████   
-██████████████████  ████████   MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+██████████████████  ████████    MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
 ██████████████████  ████████   
-████████            ████████    More desktops for WSL: https://github.com/vinberg88/opensuse
+████████            ████████    More desktops for WSL:  https://github.com/vinberg88/opensuse
 ████████  ████████  ████████
-████████  ████████  ████████    OS: Manjaro Linux x86_64 for WSL. Desktop for LINUX - MATE
+████████  ████████  ████████    Watch videos via YouTUBE: https://www.youtube.com/@mattiasvinberg
 ████████  ████████  ████████    
-████████  ████████  ████████    Host: Windows Subsystem for Linux - Manjaro-WSL (2.9.10.0)
+████████  ████████  ████████    Host: Windows Subsystem for Linux - Manjaro-WSL (3.0.5.0)
 ████████  ████████  ████████
-████████  ████████  ████████    Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+████████  ████████  ████████    Kernel: Linux 6.18.54.1-microsoft-standard-WSL2
 ████████  ████████  ████████    
-████████  ████████  ████████    OS: Windows 11 Pro for Workstations (25H2) x86_64
+████████  ████████  ████████    OS: Windows 11 Pro for Workstations (26H2) x86_64 - 2026
 ████████  ████████  ████████     
-████████  ████████  ████████    Find ME - https://github.com/vinberg88
+████████  ████████  ████████    MORE desktops for WSL - https://github.com/vinberg88
 ████████  ████████  ████████  
-████████  ████████  ████████    DOWNLOAD MANJARO: https://github.com/vinberg88/manjaro
+████████  ████████  ████████    DOWNLOAD MANJARO FOR WSL: https://github.com/vinberg88/manjaro
 ████████  ████████  ████████     
-████████  ████████  ████████    Contact - mattiasvinberg@duck.com
+████████  ████████  ████████    Mail: vinberg@duck.com - 2026
 
 
-About Mate Desktop
+About Mate Desktop https://mate-desktop.org
 
 The MATE Desktop Environment is the continuation of
 GNOME 2. It provides an intuitive and attractive
@@ -55,7 +53,7 @@ South America. Its leaves contain caffeine
 and are used to make infusions and a 
 beverage called mate. MATE is under active development
 to add support for new technologies while preserving
-a traditional desktop experience https://mate-desktop.org
+a traditional desktop experience
 
 About Manjaro for WSL - 2026 - https://manjaro.org
 
@@ -78,25 +76,25 @@ WSL desktop and Linux via YouTUBE - https://www.youtube.com/@mattiasvinberg
 
 ------------------------------------------------------
 
-██████████████████  ████████   Enjoy Manjaro on WSL and Mate desktop.
+██████████████████  ████████    Enjoy Manjaro on WSL and Mate desktop.
 ██████████████████  ████████   
-██████████████████  ████████   MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+██████████████████  ████████    MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
 ██████████████████  ████████   
 ████████            ████████    More desktops for WSL:  https://github.com/vinberg88/opensuse
 ████████  ████████  ████████
 ████████  ████████  ████████    Watch videos via YouTUBE: https://www.youtube.com/@mattiasvinberg
 ████████  ████████  ████████    
-████████  ████████  ████████    Host: Windows Subsystem for Linux - Manjaro-WSL (2.9.10.0)
+████████  ████████  ████████    Host: Windows Subsystem for Linux - Manjaro-WSL (3.0.5.0)
 ████████  ████████  ████████
-████████  ████████  ████████    Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+████████  ████████  ████████    Kernel: Linux 6.18.54.1-microsoft-standard-WSL2
 ████████  ████████  ████████    
-████████  ████████  ████████    OS: Windows 11 Pro for Workstations (25H2) x86_64
+████████  ████████  ████████    OS: Windows 11 Pro for Workstations (26H2) x86_64 - 2026
 ████████  ████████  ████████     
 ████████  ████████  ████████    MORE desktops for WSL - https://github.com/vinberg88
 ████████  ████████  ████████  
 ████████  ████████  ████████    DOWNLOAD MANJARO FOR WSL: https://github.com/vinberg88/manjaro
 ████████  ████████  ████████     
-████████  ████████  ████████    Mail: mattiasvinberg@duck.com - 2026
+████████  ████████  ████████    Mail: vinberg@duck.com - 2026
 
 ------------------------------------------------------
 
@@ -108,13 +106,7 @@ MANJARO WSL WILL SETUP USER AND PASSWORD AND HOSTNAME FOR MANJARO IN CONSOLE.
 
 ------------------------------------------------------
 
-Run this after installation will update all =)
-
-Copy and Paste in Manjaro terminal: manjaro-wsl update
-
-------------------------------------------------------
-
-Next go to MANJARO terminal and do this.
+Next go to MANJARO terminal and do this. Run this after installation =)
 
 Copy and Paste in Manjaro terminal: sudo nano /etc/pacman.conf 
 
@@ -139,17 +131,21 @@ to
 [multilib]
 Include = /etc/pacman.d/mirrorlist
 
+------------------------------------------------------
+
 Remove this line in bottom of sudo nano /etc/pacman.conf - ParallelDownloads = 5
 
 Save and quit nano.
 
 ------------------------------------------------------
 
-Reboot Manjaro - Reboot Manjaro - Reboot Manjaro
+Run this in next step and update all =)
+
+Copy and Paste in Manjaro terminal: manjaro-wsl update
 
 ------------------------------------------------------
 
-Update Manjaro after reboot.
+Update Manjaro for test so all works.
 
 sudo pacman -Syu
 
@@ -165,31 +161,31 @@ yay -Syu
 
 ------------------------------------------------------
 
-Install fastfetch
+Install fastfetch for Manjaro
 
 yay -S fastfetch
 
 To test fastfetch in terminal type: fastfetch
 
-██████████████████  ████████   Enjoy Manjaro on WSL and Mate desktop.
+██████████████████  ████████    Enjoy Manjaro on WSL and Mate desktop.
 ██████████████████  ████████   
-██████████████████  ████████   MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+██████████████████  ████████    MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
 ██████████████████  ████████   
-████████            ████████       More desktops for WSL:  https://github.com/vinberg88/opensuse
+████████            ████████    More desktops for WSL:  https://github.com/vinberg88/opensuse
 ████████  ████████  ████████
 ████████  ████████  ████████    Watch videos via YouTUBE: https://www.youtube.com/@mattiasvinberg
 ████████  ████████  ████████    
-████████  ████████  ████████    Host: Windows Subsystem for Linux - Manjaro-WSL (2.9.10.0)
+████████  ████████  ████████    Host: Windows Subsystem for Linux - Manjaro-WSL (3.0.5.0)
 ████████  ████████  ████████
-████████  ████████  ████████    Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+████████  ████████  ████████    Kernel: Linux 6.18.54.1-microsoft-standard-WSL2
 ████████  ████████  ████████    
-████████  ████████  ████████    OS: Windows 11 Pro for Workstations (25H2) x86_64
+████████  ████████  ████████    OS: Windows 11 Pro for Workstations (26H2) x86_64 - 2026
 ████████  ████████  ████████     
 ████████  ████████  ████████    MORE desktops for WSL - https://github.com/vinberg88
 ████████  ████████  ████████  
 ████████  ████████  ████████    DOWNLOAD MANJARO FOR WSL: https://github.com/vinberg88/manjaro
 ████████  ████████  ████████     
-████████  ████████  ████████    Mail: mattiasvinberg@duck.com - 2026
+████████  ████████  ████████    Mail: vinberg@duck.com - 2026
 
 ------------------------------------------------------
 
@@ -254,25 +250,25 @@ Type this in terminal and put your username there: sudo loginctl enable-linger a
 
 ----------------------------------------------------------------
 
-██████████████████  ████████   Enjoy Manjaro on WSL and Mate desktop.
+██████████████████  ████████    Enjoy Manjaro on WSL and Mate desktop.
 ██████████████████  ████████   
-██████████████████  ████████   MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+██████████████████  ████████    MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
 ██████████████████  ████████   
-████████            ████████       More desktops for WSL:  https://github.com/vinberg88/opensuse
+████████            ████████    More desktops for WSL:  https://github.com/vinberg88/opensuse
 ████████  ████████  ████████
 ████████  ████████  ████████    Watch videos via YouTUBE: https://www.youtube.com/@mattiasvinberg
 ████████  ████████  ████████    
-████████  ████████  ████████    Host: Windows Subsystem for Linux - Manjaro-WSL (2.9.10.0)
+████████  ████████  ████████    Host: Windows Subsystem for Linux - Manjaro-WSL (3.0.5.0)
 ████████  ████████  ████████
-████████  ████████  ████████    Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+████████  ████████  ████████    Kernel: Linux 6.18.54.1-microsoft-standard-WSL2
 ████████  ████████  ████████    
-████████  ████████  ████████    OS: Windows 11 Pro for Workstations (25H2) x86_64
+████████  ████████  ████████    OS: Windows 11 Pro for Workstations (26H2) x86_64 - 2026
 ████████  ████████  ████████     
 ████████  ████████  ████████    MORE desktops for WSL - https://github.com/vinberg88
 ████████  ████████  ████████  
 ████████  ████████  ████████    DOWNLOAD MANJARO FOR WSL: https://github.com/vinberg88/manjaro
 ████████  ████████  ████████     
-████████  ████████  ████████    Mail: mattiasvinberg@duck.com - 2026
+████████  ████████  ████████    Mail: vinberg@duck.com - 2026
 
 ----------------------------------------------------------------
 
@@ -294,9 +290,9 @@ Fix IP problem for X410. Cant find screen problem - MANAJRO AND MATE DESKTOP.
 
 OPEN POWERSHELL FROM MICROSOFT AND TYPE: ipconfig
 
-SAVE IP HERE FOR MANJARO: 172.30.16.1
+SAVE IP HERE FOR MANJARO: 172.28.32.1
 
-NOTE - Importent to look for ip. Last lines are IP-numbers for WSL in POWERSHELL so xserver works.
+NOTE - Importent to look for ip. Look for: Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
 
 NOW GO BACK TO MANJARO Terminal and paste this.
 
@@ -307,7 +303,7 @@ sudo ls -l /etc/resolv.conf
 sudo mv /etc/resolv.conf /tmp/resolv.conf.bak
 sudo nano /etc/resolv.conf
 
-nameserver 172.30.16.1 <-- put your ip number here from Powershell and add nameserver.
+nameserver 172.28.32.1 <-- put your ip number here from Powershell and add nameserver.
 
 sudo chattr +i /etc/resolv.conf
 sudo systemctl restart systemd-resolved
@@ -335,25 +331,26 @@ Paste in terminal: mate-session
 
 ------------------------------------------------------
 
-██████████████████  ████████   Enjoy Manjaro on WSL and Mate desktop.
+██████████████████  ████████    Enjoy Manjaro on WSL and Mate desktop.
 ██████████████████  ████████   
-██████████████████  ████████   MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+██████████████████  ████████    MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
 ██████████████████  ████████   
-████████            ████████       More desktops for WSL:  https://github.com/vinberg88/opensuse
+████████            ████████    More desktops for WSL:  https://github.com/vinberg88/opensuse
 ████████  ████████  ████████
 ████████  ████████  ████████    Watch videos via YouTUBE: https://www.youtube.com/@mattiasvinberg
 ████████  ████████  ████████    
-████████  ████████  ████████    Host: Windows Subsystem for Linux - Manjaro-WSL (2.9.10.0)
+████████  ████████  ████████    Host: Windows Subsystem for Linux - Manjaro-WSL (3.0.5.0)
 ████████  ████████  ████████
-████████  ████████  ████████    Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+████████  ████████  ████████    Kernel: Linux 6.18.54.1-microsoft-standard-WSL2
 ████████  ████████  ████████    
-████████  ████████  ████████    OS: Windows 11 Pro for Workstations (25H2) x86_64
+████████  ████████  ████████    OS: Windows 11 Pro for Workstations (26H2) x86_64 - 2026
 ████████  ████████  ████████     
 ████████  ████████  ████████    MORE desktops for WSL - https://github.com/vinberg88
 ████████  ████████  ████████  
 ████████  ████████  ████████    DOWNLOAD MANJARO FOR WSL: https://github.com/vinberg88/manjaro
 ████████  ████████  ████████     
-████████  ████████  ████████    Mail: mattiasvinberg@duck.com - 2026
+████████  ████████  ████████    Mail: vinberg@duck.com - 2026
+
 
 Regards Mattias Vinberg - Manjaro - MATE - SWEDEN - WSL - Microsoft - Linux - X410 - Stockholm - 2026
 
